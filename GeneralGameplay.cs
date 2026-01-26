@@ -37,15 +37,15 @@ namespace Mission4Assignment
                 int pos1 = combination[1] - '0';
                 int pos2 = combination[2] - '0';
 
-                if (gameBoard[combination[0]].ToString() == 'X'.ToString() &&
-                    gameBoard[combination[1]].ToString() == 'X'.ToString() &&
-                    gameBoard[combination[2]].ToString() == 'X'.ToString())
+                if (gameBoard[combination[pos0]].ToString() == 'X'.ToString() &&
+                    gameBoard[combination[pos1]].ToString() == 'X'.ToString() &&
+                    gameBoard[combination[pos2]].ToString() == 'X'.ToString())
                 {
                     winner = true;
                 }
-                else if (gameBoard[combination[0]].ToString() == 'O'.ToString() &&
-                         gameBoard[combination[1]].ToString() == 'O'.ToString() &&
-                         gameBoard[combination[2]].ToString() == 'O'.ToString())
+                else if (gameBoard[combination[pos0]].ToString() == 'O'.ToString() &&
+                         gameBoard[combination[pos1]].ToString() == 'O'.ToString() &&
+                         gameBoard[combination[pos2]].ToString() == 'O'.ToString())
                 {
                     winner = true;
                 }
