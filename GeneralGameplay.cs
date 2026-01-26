@@ -38,15 +38,15 @@ namespace Mission4Assignment
                 int pos2 = combination[2] - '0';
          
 
-                if (gameBoard[combination[pos0]] == "X" &&
-                    gameBoard[combination[pos1]] == "X" &&
-                    gameBoard[combination[pos2]] == "X")
+                if (gameBoard[pos0] == "X" &&
+                    gameBoard[pos1] == "X" &&
+                    gameBoard[pos2] == "X")
                 {
                     winner = true;
                 }
-                else if (gameBoard[combination[pos0]] == "O" &&
-                         gameBoard[combination[pos1]] == "O" &&
-                         gameBoard[combination[pos2]] == "O")
+                else if (gameBoard[pos0] == "O" &&
+                         gameBoard[pos1] == "O" &&
+                         gameBoard[pos2] == "O")
                 {
                     winner = true;
                 }
