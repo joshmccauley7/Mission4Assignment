@@ -33,15 +33,15 @@ namespace Mission4Assignment
             };
             foreach (string combination in combinations)
             {
-                if (gameBoard[combination[0]] == 'X'.ToString() &&
-                    gameBoard[combination[1]] == 'X'.ToString() &&
-                    gameBoard[combination[2]] == 'X'.ToString())
+                if (gameBoard[combination[0]].ToString() == 'X'.ToString() &&
+                    gameBoard[combination[1]].ToString() == 'X'.ToString() &&
+                    gameBoard[combination[2]].ToString() == 'X'.ToString())
                 {
                     winner = true;
                 }
-                else if (gameBoard[combination[0]] == 'O'.ToString() &&
-                         gameBoard[combination[1]] == 'O'.ToString() &&
-                         gameBoard[combination[2]] == 'O'.ToString())
+                else if (gameBoard[combination[0]].ToString() == 'O'.ToString() &&
+                         gameBoard[combination[1]].ToString() == 'O'.ToString() &&
+                         gameBoard[combination[2]].ToString() == 'O'.ToString())
                 {
                     winner = true;
                 }
