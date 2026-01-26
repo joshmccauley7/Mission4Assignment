@@ -7,28 +7,36 @@ GeneralGameplay gg = new GeneralGameplay();
 Console.WriteLine("Welcome to Tic Tac Toe!");
 
 // Create a game board array to store the players’ choices (one string array with 9 elements)
-string[] board = new string[9];
-
-gg.printBoard(board);
+string[] board = { "0", "1", "2", "3", "4", "5", "6", "7", "8" };
+gg.DisplayBoard(board);
 
 // Ask each player in turn for their choice and update the game board array
 // print the board after each choice, and check for a winner after each choice
 
 bool isWinner = false;
+int turns = 0;
 
-if isWinner == false
+while (isWinner == false)
 {
     // Ask Player X for their choice
     Console.WriteLine("Player X, please enter your choice (0-8): ");
     string playerXChoice = Console.ReadLine();
     int choiceX = int.Parse(playerXChoice);
     board[choiceX] = "X";
-    gg.printBoard(board);
-    isWinner = gg.checkWinner(board);
+    Console.WriteLine(string.Join(", ", board));
+    gg.DisplayBoard(board);
+    isWinner = gg.GameWinner(board);
+    turns++;
     // Check for a winner
-    if isWinner
+    if (isWinner)
     {
         Console.WriteLine("Player X wins!");
+        break;
+    }
+    // Check for a tie
+    if (turns >= 9 && isWinner == false)
+    {
+        Console.WriteLine("The game is a tie!");
         break;
     }
     // Ask Player O for their choice
@@ -36,12 +44,12 @@ if isWinner == false
     string playerOChoice = Console.ReadLine();
     int choiceO = int.Parse(playerOChoice);
     board[choiceO] = "O";
-    gg.printBoard(board);
-    isWinner = gg.checkWinner(board);
+    gg.DisplayBoard(board);
+    isWinner = gg.GameWinner(board);
+    turns++;
     // Check for a winner
-    if isWinner
+    if (isWinner)
     {
         Console.WriteLine("Player O wins!");
-        break;
     }
 }
