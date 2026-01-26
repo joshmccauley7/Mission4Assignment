@@ -36,7 +36,7 @@ namespace Mission4Assignment
                 int pos0 = combination[0] - '0';
                 int pos1 = combination[1] - '0';
                 int pos2 = combination[2] - '0';
-                string x = "X"
+         
 
                 if (gameBoard[combination[pos0]] == "X" &&
                     gameBoard[combination[pos1]] == "X" &&
