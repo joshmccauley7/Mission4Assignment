@@ -21,6 +21,12 @@ while (isWinner == false)
     // Ask Player X for their choice
     Console.WriteLine("Player X, please enter your choice (0-8): ");
     string playerXChoice = Console.ReadLine();
+    // error handling to check if number entered is valid and position is not already taken
+    if (playerXChoice == null || !int.TryParse(playerXChoice, out int tempX) || tempX < 0 || tempX > 8 || board[tempX] == "X" || board[tempX] == "O")
+    {
+        Console.WriteLine("Invalid choice. Please try again.");
+        continue;
+    }
     int choiceX = int.Parse(playerXChoice);
     board[choiceX] = "X";
     Console.WriteLine(string.Join(", ", board));
@@ -42,6 +48,12 @@ while (isWinner == false)
     // Ask Player O for their choice
     Console.WriteLine("Player O, please enter your choice (0-8): ");
     string playerOChoice = Console.ReadLine();
+    // error handling to check if number entered is valid and position is not already taken
+    if (playerOChoice == null || !int.TryParse(playerOChoice, out int tempO) || tempO < 0 || tempO > 8 || board[tempO] == "X" || board[tempO] == "O")
+    {
+        Console.WriteLine("Invalid choice. Please try again.");
+        continue;
+    }
     int choiceO = int.Parse(playerOChoice);
     board[choiceO] = "O";
     gg.DisplayBoard(board);
