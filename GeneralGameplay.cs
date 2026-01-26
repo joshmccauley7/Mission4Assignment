@@ -33,6 +33,10 @@ namespace Mission4Assignment
             };
             foreach (string combination in combinations)
             {
+                int pos0 = combination[0] - '0';
+                int pos1 = combination[1] - '0';
+                int pos2 = combination[2] - '0';
+
                 if (gameBoard[combination[0]].ToString() == 'X'.ToString() &&
                     gameBoard[combination[1]].ToString() == 'X'.ToString() &&
                     gameBoard[combination[2]].ToString() == 'X'.ToString())
